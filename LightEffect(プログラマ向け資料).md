@@ -23,7 +23,7 @@
 - Scene/Gameのカメラ、Renderer指定、Quality設定が意図したものか
 
 ### 2. 選別とタイルを確認
-
+![Godray](https://github.com/user-attachments/assets/41c2d0b1-8b97-4c53-a1cd-20e147374cc9)
 **Tools → LightShaft → 品質とタイルのデバッグ**（従来の **Tools → Light Shaft → Quality Diagnostics** も有効）を開きます
 
 1. Cameraを明示的に指定
