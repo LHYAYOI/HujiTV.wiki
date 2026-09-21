@@ -27,8 +27,8 @@ Projectウィンドウで、右クリック→ Create→ Audio→ SoundDataか�
 
 <table>
 <tr>
-    <td rowspan="11" valign="top">
-        <img width="453" height="798" alt="スクリーンショット 2026-09-20 195817" src="https://github.com/user-attachments/assets/d79bda44-dcb8-4f53-9cf4-40664c4ccf76" />
+    <td rowspan="11" width="35%" valign="top">
+        <img width="100%" height="798" alt="スクリーンショット 2026-09-20 195817" src="https://github.com/user-attachments/assets/d79bda44-dcb8-4f53-9cf4-40664c4ccf76" />
     </td>
     <th>変数</th>
     <th>内容</th>
