@@ -15,7 +15,7 @@ Unityの実際のUIと、Ghostモデルの描画比較で使い方を説明し�
 
 | 文書 | 内容 | 章番号 |
 | --- | --- | --- |
-| [01 基本操作](01-start.md) | 見本Materialの複製、基本6項目、資料の使い方 | 01〜04 |
+| [01 基本操作](https://github.com/LHYAYOI/HujiTV/wiki/%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C) | 見本Materialの複製、基本6項目、資料の使い方 | 01〜04 |
 | [02 色とセル陰影](02-color-and-shadow.md) | 画像・地色、影の範囲・色・柔らかさ、陰影方式、Ramp | 05〜10 |
 | [03 ツヤと材質](03-surface-and-materials.md) | ツヤ、AO、粗さ・金属度、材質の見本、任意の画像 | 11〜15 |
 | [04 輪郭・照明・画像規格](04-effects-and-textures.md) | リム・輪郭線、昼・室内・逆光、発光・Fog・切り抜き、画像の規格 | 16〜19 |
